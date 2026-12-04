@@ -5372,17 +5372,16 @@ p { font-size: inherit !important; }
 .act-note p { font-size: 17px; font-weight: 700; color: var(--color-navy); line-height: 1.6; }
 
 /* Funding */
-.act-funding { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; max-width: 1000px; margin: 0 auto; }
-.act-funding-chart { background: var(--color-offwhite); border-radius: var(--radius); padding: 32px; border: 1px solid var(--color-gray-200); }
-.act-bar-row { display: grid; grid-template-columns: 52px 1fr 110px; gap: 14px; align-items: center; margin-bottom: 18px; }
-.act-bar-label { font-weight: 800; color: var(--color-navy); }
-.act-bar-track { height: 36px; background: var(--color-gray-200); border-radius: var(--radius-sm); overflow: hidden; }
-.act-bar { height: 100%; background: var(--color-navy); border-radius: var(--radius-sm); }
-.act-bar-low { background: var(--color-orange); }
-.act-bar-value { font-weight: 800; color: var(--color-navy); text-align: right; }
-.act-bar-headline { font-size: 17px; font-weight: 700; color: var(--color-navy); margin-bottom: 22px; }
-.act-bar-headline span { font-size: 40px; font-weight: 900; color: var(--color-orange); margin-right: 8px; vertical-align: -6px; }
-.act-bar-caption { font-size: 14px; color: var(--color-gray-600); margin-top: 4px; }
+.act-funding-chart { max-width: 1000px; margin: 40px auto 0; background: var(--color-offwhite); border-radius: var(--radius); padding: 40px 48px 32px; border: 1px solid var(--color-gray-200); }
+.act-bar-headline { font-size: 18px; font-weight: 700; color: var(--color-navy); margin-bottom: 8px; }
+.act-bar-headline span { font-size: 48px; font-weight: 900; color: var(--color-orange); margin-right: 10px; vertical-align: -8px; }
+.act-cols { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; height: 340px; padding-top: 40px; border-bottom: 2px solid var(--color-gray-300); }
+.act-col { flex: 1 1 0; min-width: 0; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; position: relative; }
+.act-col-bar { width: 100%; max-width: 120px; background: var(--color-navy); border-radius: var(--radius-sm) var(--radius-sm) 0 0; }
+.act-col-low { background: var(--color-orange); }
+.act-col-value { font-weight: 800; font-size: 18px; color: var(--color-navy); margin-bottom: 10px; white-space: nowrap; }
+.act-col-label { position: absolute; bottom: -34px; font-weight: 800; color: var(--color-navy); }
+.act-bar-caption { font-size: 14px; color: var(--color-gray-600); margin-top: 48px; }
 .act-kicker { font-size: 24px !important; font-weight: 900; color: var(--color-orange) !important; margin-top: 8px; }
 
 /* Steps */
@@ -5434,7 +5433,7 @@ p { font-size: inherit !important; }
 .act-checklist + .page-hero { margin-top: 0; }
 
 @media (max-width: 900px) {
-  .act-stats, .act-pillars, .act-funding, .act-join-grid { grid-template-columns: 1fr; }
+  .act-stats, .act-pillars, .act-join-grid { grid-template-columns: 1fr; }
   .act-resources .act-resource { flex-basis: calc((100% - 24px) / 2); }
 }
 @media (max-width: 600px) {
@@ -5445,7 +5444,9 @@ p { font-size: inherit !important; }
   .act-stat-num { font-size: 56px; }
   .act-join-copy h2 { font-size: 30px; }
   .act-ask { padding: 24px; }
-  .act-funding-chart { padding: 24px 20px; }
-  .act-bar-row { grid-template-columns: 40px 1fr 84px; gap: 10px; }
-  .act-bar-value { font-size: 14px; }
+  .act-funding-chart { padding: 24px 16px 20px; }
+  .act-bar-headline span { font-size: 36px; }
+  .act-cols { gap: 8px; height: 240px; }
+  .act-col-value { font-size: 12px; white-space: normal; text-align: center; line-height: 1.2; margin-bottom: 6px; }
+  .act-col-label { font-size: 13px; }
 }
