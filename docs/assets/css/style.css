@@ -5380,6 +5380,8 @@ p { font-size: inherit !important; }
 .act-bar { height: 100%; background: var(--color-navy); border-radius: var(--radius-sm); }
 .act-bar-low { background: var(--color-orange); }
 .act-bar-value { font-weight: 800; color: var(--color-navy); text-align: right; }
+.act-bar-headline { font-size: 17px; font-weight: 700; color: var(--color-navy); margin-bottom: 22px; }
+.act-bar-headline span { font-size: 40px; font-weight: 900; color: var(--color-orange); margin-right: 8px; vertical-align: -6px; }
 .act-bar-caption { font-size: 14px; color: var(--color-gray-600); margin-top: 4px; }
 .act-kicker { font-size: 24px !important; font-weight: 900; color: var(--color-orange) !important; margin-top: 8px; }
 
@@ -5443,4 +5445,7 @@ p { font-size: inherit !important; }
   .act-stat-num { font-size: 56px; }
   .act-join-copy h2 { font-size: 30px; }
   .act-ask { padding: 24px; }
+  .act-funding-chart { padding: 24px 20px; }
+  .act-bar-row { grid-template-columns: 40px 1fr 84px; gap: 10px; }
+  .act-bar-value { font-size: 14px; }
 }
