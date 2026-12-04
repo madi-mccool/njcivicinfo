@@ -2,449 +2,341 @@
 layout: default
 title: "Take Action for Local News in New Jersey"
 permalink: /staging/act/
-description: "The New Jersey Civic Information Consortium is calling for the restoration of funding in the final FY27 state budget. Here's what's at stake, why it matters, and how you can help."
+description: "Good neighbors are informed neighbors. Ask New Jersey lawmakers to fund the New Jersey Civic Information Consortium in the FY28 state budget and establish reliable, recurring support for independent local news."
 noindex: true
 sitemap: false
+staging: true
+# ------------------------------------------------------------------
+# LAUNCH CHECKLIST: every placeholder on this page is marked with
+# class="act-pin" (plus data-pin="..."). Before going live:
+#   1. Replace each pending link below, then remove its act-pin class.
+#      `grep -n act-pin docs/act.html` must return nothing.
+#   2. Change permalink to /act/ and delete noindex, sitemap, staging.
+#   3. Rename the WordPress /act page slug to act-archive (WP admin).
+# ------------------------------------------------------------------
+pending_links:
+  - "Sign the Petition: petition link (hero, step 1, closing)"
+  - "Campaign explainer video embed"
+  - "Find Your Lawmakers: legislator lookup link"
+  - "Get the Advocacy Toolkit: resource link (step 2 and Resources card)"
+  - "Share Your Story: public story form link"
+  - "Contact Your Legislators card: link"
+  - "Social Media Graphics: download link"
+  - "Campaign Materials for Organizations: link"
+  - "Sign-up form: confirm fields (email required; first name, ZIP optional) and button label 'Count me in' in EveryAction"
 ---
 
-<!-- STAGING DRAFT: starting point carried over from /fundlocalnews/. Final URL will be /act/ (change permalink at launch, remove noindex/sitemap lines and this banner). -->
+{% if page.staging %}
 <div class="ep-staging-banner" role="note">
-  <strong>Staging draft</strong> &mdash; new advocacy page, final URL <code>/act/</code>. Content carried over from /fundlocalnews/ pending new layout and copy.
+  <strong>Staging draft</strong> &mdash; final URL <code>/act/</code>. Dashed outlines mark links that aren&rsquo;t built yet.
+  <a href="#launch-checklist" class="act-checklist-toggle">See launch checklist ({{ page.pending_links | size }})</a>
 </div>
+<div class="act-checklist" id="launch-checklist">
+  <div class="content-container">
+    <strong>Before launch, fill in:</strong>
+    <ul>
+      {% for item in page.pending_links %}<li>{{ item }}</li>{% endfor %}
+    </ul>
+  </div>
+</div>
+{% endif %}
 
-<!-- Section 1: Hero -->
-<section class="page-hero page-hero-advocacy">
+<!-- Hero -->
+<section class="page-hero page-hero-advocacy act-hero">
   <div class="page-hero-content">
-    <span class="hero-label">Take Action</span>
-    <h1>Support Funding for Local News in New Jersey</h1>
-    <p class="page-hero-subtitle">The New Jersey Civic Information Consortium is calling for the restoration of funding in the final FY27 state budget. Here's what's at stake, why it matters, and how you can help.</p>
+    <span class="hero-label">Take Action &middot; FY28 State Budget</span>
+    <h1>Good neighbors are <span class="act-highlight">informed neighbors.</span></h1>
+    <p class="page-hero-subtitle">Support local journalism. Strengthen New Jersey communities.</p>
     <div class="hero-buttons" style="margin-top: 28px;">
-      <a href="#statement" class="btn btn-primary">Read Our Statement</a>
-      <a href="#how-you-can-help" class="btn btn-outline">Take Action</a>
-      <a href="{{ '/what-we-do/' | relative_url }}" class="btn btn-outline">Learn About the Consortium</a>
+      <a href="#launch-checklist" class="btn btn-primary act-pin" data-pin="Petition link">Sign the Petition</a>
+      <a href="#join" class="btn btn-outline">Join the Campaign</a>
     </div>
   </div>
 </section>
 
 <!-- Anchor Navigation -->
-<nav class="advocacy-nav" id="advocacy-nav">
+<nav class="advocacy-nav" aria-label="On this page">
   <div class="content-container">
     <ul class="advocacy-nav-links">
-      <li><a href="#whats-at-stake">What's at Stake</a></li>
+      <li><a href="#watch">Watch</a></li>
       <li><a href="#why-it-matters">Why It Matters</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#what-happens-next">What Happens Next</a></li>
-      <li><a href="#how-you-can-help">How You Can Help</a></li>
+      <li><a href="#the-consortium">The Consortium</a></li>
+      <li><a href="#funding">Funding</a></li>
+      <li><a href="#how-you-can-help">Take Action</a></li>
+      <li><a href="#join">Join</a></li>
       <li><a href="#resources">Resources</a></li>
-      <li><a href="#statement">Statement</a></li>
-      <li><a href="#faq">FAQ</a></li>
     </ul>
   </div>
 </nav>
 
-<!-- Section 2: What's at Stake -->
-<section class="content-section bg-offwhite" id="whats-at-stake">
-  <div class="content-container">
-    <div class="section-header">
-      <span class="section-label">The Impact</span>
-      <h2>What's at Stake</h2>
-    </div>
-
-    <div class="advocacy-two-col">
-      <div class="advocacy-stakes-list">
-        <ul class="advocacy-bullet-list">
-          <li>The proposed cut would eliminate state support for the Consortium</li>
-          <li>That would reduce or halt funding for local journalism and civic information projects</li>
-          <li>Communities already experiencing information gaps would be hit hardest</li>
-          <li>Minority, immigrant, low-income, and rural communities are especially vulnerable when local information systems weaken</li>
-          <li>At a time when misinformation is rising and local reporting is shrinking, New Jersey should not step back from its commitment</li>
-        </ul>
-      </div>
-
-      <div class="advocacy-callout-box">
-        <h3>Why This Matters</h3>
-        <ul class="advocacy-impact-list">
-          <li>
-            <i class="fas fa-newspaper"></i>
-            <span>Less local reporting</span>
-          </li>
-          <li>
-            <i class="fas fa-users"></i>
-            <span>Fewer trusted sources of community information</span>
-          </li>
-          <li>
-            <i class="fas fa-balance-scale"></i>
-            <span>Less accountability</span>
-          </li>
-          <li>
-            <i class="fas fa-vote-yea"></i>
-            <span>Lower civic participation</span>
-          </li>
-          <li>
-            <i class="fas fa-exclamation-triangle"></i>
-            <span>Greater vulnerability to misinformation</span>
-          </li>
-        </ul>
+<!-- Intro / The Ask -->
+<section class="content-section act-intro">
+  <div class="content-container act-narrow">
+    <p class="act-lead">When your school board changes its budget, a bus route changes, or your town considers a new development, how do you find out what&rsquo;s happening?</p>
+    <p>Local journalism helps us understand the decisions that shape our everyday lives. It connects neighbors to reliable information, holds decision-makers accountable, and gives communities a voice.</p>
+    <p class="act-emphasis">But that work needs funding it can count on.</p>
+    <div class="act-ask">
+      <p>We&rsquo;re calling on New Jersey lawmakers to fund the New Jersey Civic Information Consortium in the FY28 state budget and establish reliable, recurring support for independent local news.</p>
+      <div class="act-buttons">
+        <a href="#launch-checklist" class="btn btn-primary act-pin" data-pin="Petition link">Sign the Petition</a>
+        <a href="#join" class="btn btn-outline-dark">Join the Campaign</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Section 4: Why the Consortium Matters -->
+<!-- Video -->
+<section class="content-section bg-offwhite" id="watch">
+  <div class="content-container act-narrow">
+    <div class="section-header">
+      <span class="section-label">Watch</span>
+      <h2>See what we&rsquo;re fighting for.</h2>
+    </div>
+    <div class="act-video act-pin" data-pin="Video embed">
+      <!-- Replace this div's contents with the FY28 campaign explainer embed (e.g. YouTube iframe). -->
+      <div class="act-video-placeholder">
+        <i class="fas fa-play-circle" aria-hidden="true"></i>
+        <span>FY28 campaign explainer video</span>
+      </div>
+    </div>
+    <p class="act-caption">A short video about why local news matters, what the Consortium makes possible, and why New Jersey needs to invest in its future.</p>
+  </div>
+</section>
+
+<!-- Why It Matters -->
 <section class="content-section" id="why-it-matters">
   <div class="content-container">
     <div class="section-header">
-      <span class="section-label">Proof Points</span>
-      <h2>Why the Consortium Should Be Funded</h2>
+      <span class="section-label">Local news makes stronger communities possible</span>
+      <h2>Big stories start on small streets.</h2>
+    </div>
+    <div class="act-narrow">
+      <p>A school board votes on a new budget. A town council considers a housing development. A winter storm disrupts transportation. A family needs to know where to find assistance.</p>
+      <p>These aren&rsquo;t just headlines. They&rsquo;re decisions and events that affect our families, our neighborhoods, and our futures.</p>
+      <p>Local journalists help us understand what&rsquo;s happening, why it matters, and what we can do about it.</p>
+      <p class="act-emphasis">And that reporting reaches far beyond the people who can attend a public meeting.</p>
     </div>
 
-    <div class="advocacy-proof-grid">
-      <div class="advocacy-proof-card">
-        <div class="advocacy-proof-number">1</div>
-        <h3>The Consortium is a proven model</h3>
-        <p>The Consortium is a first-of-its-kind public investment in local news and civic information. Other states continue to use the Consortium as a model for their civic information needs.</p>
+    <div class="act-stats">
+      <div class="act-stat act-stat-primary">
+        <span class="act-stat-num">46%</span>
+        <p>of New Jersey adults said they <strong>read a news report about a public meeting</strong> in the past year.</p>
       </div>
-      <div class="advocacy-proof-card">
-        <div class="advocacy-proof-number">2</div>
-        <h3>It reaches communities that are too often overlooked</h3>
-        <p>Funding supports projects that serve underserved communities and expand access to trustworthy information.</p>
-      </div>
-      <div class="advocacy-proof-card">
-        <div class="advocacy-proof-number">3</div>
-        <h3>It strengthens civic life</h3>
-        <p>Local journalism helps residents understand local issues, participate in public life, and hold institutions accountable.</p>
-      </div>
-      <div class="advocacy-proof-card">
-        <div class="advocacy-proof-number">4</div>
-        <h3>It has measurable impact</h3>
-        <p>To date, the Consortium has invested more than $12 million in community-driven local journalism across New Jersey, with grantees estimated to reach 1 in 4 New Jersey households.</p>
-      </div>
-      <div class="advocacy-proof-card">
-        <div class="advocacy-proof-number">5</div>
-        <h3>New Jersey has been a national leader</h3>
-        <p>The state has stood out nationally for recognizing local news as public infrastructure worth investing in.</p>
-      </div>
-      <div class="advocacy-proof-card">
-        <div class="advocacy-proof-number">6</div>
-        <h3>Economic Impact</h3>
-        <p>Beyond civic life, local news strengthens our economy and social fabric. It supports small businesses through local advertising, helps residents make informed decisions, and fosters a shared understanding of issues across neighborhoods, cities, and counties.</p>
+      <div class="act-stat">
+        <span class="act-stat-num">18%</span>
+        <p>said they <strong>attended or watched</strong> a municipal, county, or school board meeting.</p>
       </div>
     </div>
+    <p class="act-source">Source: September 2026 Rutgers&ndash;Eagleton Poll of 1,004 New Jersey adults.</p>
+
+    <blockquote class="act-pullquote">
+      <p>Information belongs to everyone. You shouldn&rsquo;t have to take time off work or attend every meeting to know what&rsquo;s happening in your community.</p>
+    </blockquote>
   </div>
 </section>
 
-<!-- Section 5: About the Consortium -->
-<section class="content-section bg-offwhite" id="about">
+<!-- The Consortium -->
+<section class="content-section bg-offwhite" id="the-consortium">
   <div class="content-container">
     <div class="section-header">
-      <span class="section-label">Who We Are</span>
-      <h2>About the New Jersey Civic Information Consortium</h2>
+      <span class="section-label">About the Consortium</span>
+      <h2>What does the Consortium make possible?</h2>
+    </div>
+    <div class="act-narrow">
+      <p>The New Jersey Civic Information Consortium was created in 2018 to strengthen local news and civic information across the state.</p>
+      <p>As an independent nonprofit, the Consortium invests in the people, organizations, and ideas making community-based news more accessible, sustainable, and responsive to the needs of New Jersey residents.</p>
+      <p class="act-emphasis">Our work goes beyond funding individual news stories. We support the infrastructure that helps local journalism thrive.</p>
     </div>
 
-    <div class="advocacy-about-text">
-      <p>The New Jersey Civic Information Consortium is a first-of-its-kind initiative established by the State of New Jersey in 2018 to support the revitalization of local news and information across the state. The Consortium provides funding to projects that meet the information needs of underserved communities, encourage civic engagement, and strengthen local journalism. By investing in innovative and sustainable local news models, the Consortium is committed to ensuring every New Jersey resident has access to reliable, trustworthy, community-based news and information.</p>
+    <div class="act-pillars">
+      <div class="advocacy-action-card">
+        <div class="advocacy-action-icon"><i class="fas fa-hand-holding-usd" aria-hidden="true"></i></div>
+        <h3>Grants that strengthen local reporting</h3>
+        <p>Supporting independent newsrooms and community organizations that provide essential reporting and information where it&rsquo;s needed most.</p>
+      </div>
+      <div class="advocacy-action-card">
+        <div class="advocacy-action-icon"><i class="fas fa-user-graduate" aria-hidden="true"></i></div>
+        <h3>Training that develops the next generation</h3>
+        <p>Helping emerging journalists gain real-world experience and build careers serving New Jersey communities.</p>
+      </div>
+      <div class="advocacy-action-card">
+        <div class="advocacy-action-icon"><i class="fas fa-search" aria-hidden="true"></i></div>
+        <h3>Research that identifies community needs</h3>
+        <p>Understanding where information gaps exist and how local news can better serve residents.</p>
+      </div>
+      <div class="advocacy-action-card">
+        <div class="advocacy-action-icon"><i class="fas fa-lightbulb" aria-hidden="true"></i></div>
+        <h3>Innovation that builds a stronger future</h3>
+        <p>Investing in new approaches, partnerships, and ideas that make local journalism more sustainable and accessible.</p>
+      </div>
     </div>
 
-    <div class="advocacy-facts-grid">
-      <div class="advocacy-fact-card">
-        <div class="advocacy-fact-number">2018</div>
-        <div class="advocacy-fact-label">Established</div>
-      </div>
-      <div class="advocacy-fact-card">
-        <div class="advocacy-fact-number">2021</div>
-        <div class="advocacy-fact-label">First grant round launched</div>
-      </div>
-      <div class="advocacy-fact-card">
-        <div class="advocacy-fact-number">$12M+</div>
-        <div class="advocacy-fact-label">Invested in local journalism</div>
-      </div>
-      <div class="advocacy-fact-card">
-        <div class="advocacy-fact-number">1 in 4</div>
-        <div class="advocacy-fact-label">NJ households reached</div>
-      </div>
+    <div class="act-note">
+      <i class="fas fa-shield-alt" aria-hidden="true"></i>
+      <p>Our funding supports independent journalism. It does not give the state control over what journalists cover or publish.</p>
     </div>
-
   </div>
 </section>
 
-<!-- Section 6: What Happens Next -->
-<section class="content-section" id="what-happens-next">
+<!-- Funding -->
+<section class="content-section" id="funding">
   <div class="content-container">
     <div class="section-header">
-      <span class="section-label">Budget Process</span>
-      <h2>What Happens Next</h2>
+      <span class="section-label">The Stakes</span>
+      <h2>New Jersey invested in local news. Now we need to protect that investment.</h2>
     </div>
-
-    <div class="advocacy-about-text">
-      <p>The Governor's proposed budget is the beginning of the state budget process. In the coming months, the New Jersey Legislature will review, negotiate, and determine the final state budget. The Consortium will be working with legislators and partners across the state to advocate for the restoration of funding in the final budget.</p>
+    <div class="act-funding">
+      <div class="act-funding-copy">
+        <p>New Jersey created a first-of-its-kind model for supporting independent local journalism through public investment.</p>
+        <p class="act-emphasis">But state funding for the Consortium has declined significantly.</p>
+      </div>
+      <div class="act-funding-chart" role="img" aria-label="State funding for the Consortium: $2.5 million in FY26, $1 million in FY27.">
+        <div class="act-bar-row">
+          <span class="act-bar-label">FY26</span>
+          <div class="act-bar-track"><div class="act-bar" style="width: 100%;"></div></div>
+          <span class="act-bar-value">$2.5 million</span>
+        </div>
+        <div class="act-bar-row">
+          <span class="act-bar-label">FY27</span>
+          <div class="act-bar-track"><div class="act-bar act-bar-low" style="width: 40%;"></div></div>
+          <span class="act-bar-value">$1 million</span>
+        </div>
+        <p class="act-bar-caption">State funding for the Consortium</p>
+      </div>
     </div>
-
-    <div class="advocacy-timeline">
-      <div class="advocacy-timeline-item">
-        <div class="advocacy-timeline-marker">
-          <i class="fas fa-file-alt"></i>
-        </div>
-        <div class="advocacy-timeline-content">
-          <h3>Governor releases proposed budget</h3>
-          <p>The starting point of the annual budget process</p>
-        </div>
-      </div>
-      <div class="advocacy-timeline-item">
-        <div class="advocacy-timeline-marker">
-          <i class="fas fa-landmark"></i>
-        </div>
-        <div class="advocacy-timeline-content">
-          <h3>Legislative review and negotiations</h3>
-          <p>The Legislature reviews, amends, and negotiates the budget</p>
-        </div>
-      </div>
-      <div class="advocacy-timeline-item">
-        <div class="advocacy-timeline-marker">
-          <i class="fas fa-bullhorn"></i>
-        </div>
-        <div class="advocacy-timeline-content">
-          <h3>Advocacy and public engagement</h3>
-          <p>Stakeholders and community members make their voices heard</p>
-        </div>
-      </div>
-      <div class="advocacy-timeline-item">
-        <div class="advocacy-timeline-marker">
-          <i class="fas fa-check-circle"></i>
-        </div>
-        <div class="advocacy-timeline-content">
-          <h3>Final state budget adopted</h3>
-          <p>The Legislature votes on and adopts the final budget by end of June</p>
-        </div>
-      </div>
+    <div class="act-narrow" style="margin-top: 40px;">
+      <p>With reduced resources, the Consortium is not currently awarding new grants. That means fewer opportunities to support reporting, training, and community information projects across New Jersey.</p>
+      <p>Local newsrooms need the stability to plan for the future, retain journalists, build relationships, and continue covering the communities that depend on them.</p>
+      <p>We&rsquo;re asking New Jersey to include the Consortium in the FY28 state budget and establish a reliable, recurring source of support for independent local news and civic information.</p>
+      <p class="act-kicker">Not just for one budget cycle. For the long term.</p>
     </div>
   </div>
 </section>
 
-<!-- Section 7: How You Can Help -->
+<!-- How You Can Help -->
 <section class="content-section bg-offwhite" id="how-you-can-help">
   <div class="content-container">
     <div class="section-header">
       <span class="section-label">Get Involved</span>
-      <h2>How You Can Help</h2>
+      <h2>Your voice can make a difference.</h2>
+      <p>You don&rsquo;t have to be a journalist to advocate for local news. Whether you read your hometown newspaper, follow a neighborhood news account, or rely on reporting to understand decisions at your child&rsquo;s school, this campaign is for you.</p>
     </div>
 
-    <div class="advocacy-action-grid">
-      <div class="advocacy-action-card">
-        <div class="advocacy-action-icon">
-          <i class="fas fa-phone-alt"></i>
+    <ol class="act-steps">
+      <li class="act-step">
+        <span class="act-step-num" aria-hidden="true">1</span>
+        <h3>Sign the petition.</h3>
+        <p>Add your name to the call for dependable state funding for local news. Then share the petition with a friend, neighbor, or community group.</p>
+        <div class="act-step-actions">
+          <a href="#launch-checklist" class="btn btn-primary act-pin" data-pin="Petition link">Sign the Petition</a>
         </div>
-        <h3>Contact your legislators</h3>
-        <p>Encourage them to support restoration of funding for the New Jersey Civic Information Consortium in the final state budget.</p>
-      </div>
-      <div class="advocacy-action-card">
-        <div class="advocacy-action-icon">
-          <i class="fas fa-hand-holding-heart"></i>
+      </li>
+      <li class="act-step">
+        <span class="act-step-num" aria-hidden="true">2</span>
+        <h3>Contact your state lawmakers.</h3>
+        <p>Your state senator and Assembly members have a role in deciding what New Jersey funds. Tell them why local news matters to your community and ask them to support the Consortium in the FY28 budget.</p>
+        <p>We&rsquo;ve made it easy to get started with sample messages and talking points.</p>
+        <div class="act-step-actions">
+          <a href="#launch-checklist" class="btn btn-primary act-pin" data-pin="Legislator lookup link">Find Your Lawmakers</a>
+          <a href="#launch-checklist" class="act-textlink act-pin" data-pin="Toolkit link">Get the Advocacy Toolkit <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
         </div>
-        <h3>Support local news directly</h3>
-        <p>Subscribe to local outlets, donate if possible, and share trusted reporting in your community.</p>
-      </div>
-      <div class="advocacy-action-card">
-        <div class="advocacy-action-icon">
-          <i class="fas fa-users"></i>
+      </li>
+      <li class="act-step">
+        <span class="act-step-num" aria-hidden="true">3</span>
+        <h3>Tell us your story.</h3>
+        <p class="act-step-sub">Who tells your story?</p>
+        <p>Has local reporting helped you understand a decision, find a resource, or make a difference in your community? We want to hear about it.</p>
+        <p>Your experiences can help show lawmakers why local news deserves lasting support.</p>
+        <div class="act-step-actions">
+          <a href="#launch-checklist" class="btn btn-primary act-pin" data-pin="Story form link">Share Your Story</a>
         </div>
-        <h3>Stay connected locally</h3>
-        <p>Attend public meetings, follow local reporting, and stay engaged with the issues affecting your town.</p>
-      </div>
-      <div class="advocacy-action-card">
-        <div class="advocacy-action-icon">
-          <i class="fas fa-comment-dots"></i>
-        </div>
-        <h3>Share impact stories</h3>
-        <p>If Consortium-supported journalism has made a difference in your community, tell us about it.</p>
-      </div>
-    </div>
+      </li>
+    </ol>
+  </div>
+</section>
 
-    <div class="advocacy-action-buttons">
-      <a href="https://www.njleg.state.nj.us/legislative-roster" target="_blank" rel="noopener" class="btn btn-primary">Find Your Legislators</a>
-      <a href="#resources" class="btn btn-outline-dark">Advocacy Resources</a>
-      <a href="#contact" class="btn btn-outline-dark">Share Your Story</a>
+<!-- Join the Campaign -->
+<section class="content-section act-join" id="join">
+  <div class="content-container">
+    <div class="act-join-grid">
+      <div class="act-join-copy">
+        <span class="section-label">Join the Campaign</span>
+        <h2>Join the campaign for stronger local news.</h2>
+        <p class="act-emphasis">The future of local journalism belongs to all of us.</p>
+        <p>Sign up to receive campaign updates, opportunities to take action, and materials you can share with your neighbors and community.</p>
+        <p>Together, we can make sure more New Jerseyans have access to the news and information they need.</p>
+      </div>
+      <div class="act-join-form">
+        <link rel="preload" href="https://static.everyaction.com/ea-actiontag/at.js" as="script" crossorigin="anonymous">
+        <link rel="preload" href="https://static.everyaction.com/ea-actiontag/at.min.css" as="style">
+        <script type="text/javascript" src="https://static.everyaction.com/ea-actiontag/at.js" crossorigin="anonymous"></script>
+        <div class="ngp-form"
+             data-form-url="https://secure.everyaction.com/v1/Forms/PMjFpUiRuEmfxS2TOOMNlA2"
+             data-fastaction-endpoint="https://fastaction.ngpvan.com"
+             data-inline-errors="true"
+             data-fastaction-nologin="true"
+             data-mobile-autofocus="false">
+        </div>
+        <noscript><p><a href="https://secure.everyaction.com/PMjFpUiRuEmfxS2TOOMNlA2" class="btn btn-primary">Count Me In</a></p></noscript>
+        <p class="act-form-note">We&rsquo;ll send you updates about the campaign and ways to support local news in New Jersey. Form not loading? <a href="https://secure.everyaction.com/PMjFpUiRuEmfxS2TOOMNlA2" target="_blank" rel="noopener">Sign up here</a>.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- Section 8: Resources -->
-<section class="content-section" id="resources">
+<!-- Resources -->
+<section class="content-section bg-offwhite" id="resources">
   <div class="content-container">
     <div class="section-header">
       <span class="section-label">Toolkit</span>
-      <h2>Resources</h2>
-      <p>Tools and materials to support your advocacy efforts. We've put together a working toolkit that houses all of the resources listed below in one place.</p>
-      <div style="margin-top: 20px;">
-        <a href="https://docs.google.com/document/d/1z-z_eroHZaFie0EYar7648dd0pXJ3keKYMUlpiBTJuQ/edit?usp=sharing" target="_blank" rel="noopener" class="btn btn-primary">Access the Toolkit</a>
-      </div>
+      <h2>Campaign resources</h2>
+      <p>Help spread the word in your newsroom, neighborhood, organization, or community.</p>
     </div>
-
-    <div class="advocacy-resources-grid">
-      <div class="advocacy-resource-item">
-        <i class="fas fa-file-alt"></i>
-        <span>General advocacy one-pager</span>
-      </div>
-      <div class="advocacy-resource-item">
-        <i class="fas fa-envelope"></i>
-        <span>Sample email to legislators</span>
-      </div>
-      <div class="advocacy-resource-item">
-        <i class="fas fa-phone"></i>
-        <span>Sample phone call script</span>
-      </div>
-      <div class="advocacy-resource-item">
-        <i class="fas fa-hashtag"></i>
-        <span>Social media toolkit</span>
-      </div>
-      <div class="advocacy-resource-item">
-        <i class="fas fa-image"></i>
-        <span>Shareable graphics</span>
-      </div>
-      <div class="advocacy-resource-item">
-        <i class="fas fa-comments"></i>
-        <span>Talking points for partners and supporters</span>
-      </div>
-    </div>
-
-    <p style="text-align: center; color: var(--color-gray-600); margin-top: 32px; font-size: 16px; font-style: italic;">We will continue updating this doc with additional tools and resources as the budget process moves forward.</p>
-  </div>
-</section>
-
-<!-- Consortium Statement -->
-<section class="content-section" id="statement">
-  <div class="content-container">
-    <div class="section-header">
-      <span class="section-label">Consortium Statement</span>
-      <h2>Our Statement on the Proposed FY27 Budget</h2>
-    </div>
-
-    <div class="advocacy-statement-card">
-      <div class="advocacy-statement-content">
-        <p>The New Jersey Civic Information Consortium is disappointed to see the removal of Consortium funding in the Governor's proposed FY27 budget. While we understand the challenges of this budget year, the removal of Consortium allocation will eliminate funding for local news and lead to&hellip;</p>
-        <div style="text-align: center; margin-top: 32px;">
-          <a href="{{ '/fundlocalnews-statement/' | relative_url }}" class="btn btn-primary">Read the Full Statement</a>
-        </div>
-      </div>
+    <div class="act-resources">
+      <a href="#launch-checklist" class="act-resource act-pin" data-pin="Toolkit link">
+        <i class="fas fa-file-alt" aria-hidden="true"></i>
+        <h3>FY28 Advocacy Toolkit</h3>
+        <p>Key messages, talking points, and practical ways to advocate for state funding.</p>
+        <span class="act-resource-cta">Download Toolkit <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+      <a href="#launch-checklist" class="act-resource act-pin" data-pin="Contact legislators link">
+        <i class="fas fa-landmark" aria-hidden="true"></i>
+        <h3>Contact Your Legislators</h3>
+        <p>Find your elected representatives and access sample emails and phone scripts.</p>
+        <span class="act-resource-cta">Get Started <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+      <a href="#launch-checklist" class="act-resource act-pin" data-pin="Social graphics link">
+        <i class="fas fa-hashtag" aria-hidden="true"></i>
+        <h3>Social Media Graphics</h3>
+        <p>Download ready-to-share graphics and messages to help spread the word.</p>
+        <span class="act-resource-cta">Download Graphics <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+      <a href="{{ '/impact-report/' | relative_url }}" class="act-resource">
+        <i class="fas fa-chart-line" aria-hidden="true"></i>
+        <h3>Consortium Impact Report</h3>
+        <p>Explore how investments in local news are making a difference in communities across New Jersey.</p>
+        <span class="act-resource-cta">View Impact Report <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
+      <a href="#launch-checklist" class="act-resource act-pin" data-pin="Organizations materials link">
+        <i class="fas fa-users" aria-hidden="true"></i>
+        <h3>Campaign Materials for Organizations</h3>
+        <p>Resources for newsrooms, nonprofits, libraries, and community groups that want to get involved.</p>
+        <span class="act-resource-cta">Explore Resources <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      </a>
     </div>
   </div>
 </section>
 
-<!-- Section 9: Share Your Story / Contact -->
-<section class="content-section bg-offwhite" id="contact">
-  <div class="content-container">
-    <div class="section-header">
-      <span class="section-label">Connect With Us</span>
-      <h2>Share a Story or Get in Touch</h2>
-    </div>
-
-    <div class="advocacy-about-text">
-      <p>Has local journalism made a difference in your community? Has Consortium-supported reporting informed residents, surfaced a problem, supported a local business, or strengthened civic participation? We want to hear from you.</p>
-    </div>
-
-    <div class="advocacy-contact-grid">
-      <div class="advocacy-contact-card">
-        <i class="fas fa-envelope"></i>
-        <h3>Share your story</h3>
-        <p>We want to hear from you!<br><a href="mailto:info@njcivicinfo.org">info@njcivicinfo.org</a></p>
-      </div>
-      <div class="advocacy-contact-card">
-        <i class="fas fa-microphone"></i>
-        <h3>Media Contact</h3>
-        <p>Madison McCool<br>Grants &amp; Communications Manager<br><a href="mailto:madi@njcivicinfo.org">madi@njcivicinfo.org</a></p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Section 10: Closing CTA -->
-<section class="cta-section">
+<!-- Closing CTA -->
+<section class="cta-section act-closing">
   <div class="cta-container" style="max-width: 800px;">
-    <h2>New Jersey has been a national leader in supporting local journalism. Let's keep it that way.</h2>
-    <div class="cta-buttons" style="margin-top: 32px;">
-      <a href="#how-you-can-help" class="btn btn-primary">Take Action for Local News</a>
+    <h2>Good neighbors are informed neighbors.</h2>
+    <p>Every New Jersey community deserves access to reliable local news. And every community has a role to play in protecting it.</p>
+    <p class="act-closing-ask">Help secure lasting support for local journalism in New Jersey.</p>
+    <div class="cta-buttons">
+      <a href="#launch-checklist" class="btn btn-primary act-pin" data-pin="Petition link">Sign the Petition</a>
+      <a href="#join" class="btn btn-outline">Join the Campaign</a>
     </div>
-  </div>
-</section>
-
-<!-- Section 11: FAQ -->
-<section class="content-section" id="faq">
-  <div class="content-container">
-    <div class="section-header">
-      <span class="section-label">Common Questions</span>
-      <h2>Frequently Asked Questions</h2>
-    </div>
-
-    <div class="expand-list faq-list" style="max-width: 800px; margin: 0 auto;">
-
-      <div class="expand-item">
-        <button class="expand-toggle" aria-expanded="false">
-          <div class="expand-header">
-            <h3>What happened in the proposed FY27 budget?</h3>
-          </div>
-          <span class="expand-icon">+</span>
-        </button>
-        <div class="expand-content">
-          <p>The Governor's proposal did not include funding for the Consortium.</p>
-        </div>
-      </div>
-
-      <div class="expand-item">
-        <button class="expand-toggle" aria-expanded="false">
-          <div class="expand-header">
-            <h3>Does this mean the Consortium is defunded already?</h3>
-          </div>
-          <span class="expand-icon">+</span>
-        </button>
-        <div class="expand-content">
-          <p>No. The proposed budget is the first step. The Legislature will determine the final state budget.</p>
-        </div>
-      </div>
-
-      <div class="expand-item">
-        <button class="expand-toggle" aria-expanded="false">
-          <div class="expand-header">
-            <h3>Why does the Consortium matter?</h3>
-          </div>
-          <span class="expand-icon">+</span>
-        </button>
-        <div class="expand-content">
-          <p>The Consortium supports local journalism and civic information projects that help New Jersey residents stay informed, connected, and engaged.</p>
-        </div>
-      </div>
-
-      <div class="expand-item">
-        <button class="expand-toggle" aria-expanded="false">
-          <div class="expand-header">
-            <h3>Who does the Consortium serve?</h3>
-          </div>
-          <span class="expand-icon">+</span>
-        </button>
-        <div class="expand-content">
-          <p>The Consortium funds projects across New Jersey, with a focus on strengthening local news and meeting the information needs of underserved communities. We estimate our grantees are reaching 1 in every 4 New Jersey households.</p>
-        </div>
-      </div>
-
-      <div class="expand-item">
-        <button class="expand-toggle" aria-expanded="false">
-          <div class="expand-header">
-            <h3>What can I do to help?</h3>
-          </div>
-          <span class="expand-icon">+</span>
-        </button>
-        <div class="expand-content">
-          <p>Contact your legislators, support local news organizations, share trusted reporting, and use the <a href="#resources">advocacy resources</a> on this page.</p>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- Newsletter CTA -->
-<section class="content-section bg-offwhite" style="padding: 60px 0;">
-  <div class="content-container" style="text-align: center;">
-    <h3 style="font-size: 24px; margin-bottom: 12px;">Stay Updated</h3>
-    <p style="color: var(--color-gray-600); margin-bottom: 24px;">Subscribe to our newsletter for the latest updates on the budget process and advocacy efforts.</p>
-    <a href="https://secure.everyaction.com/-A4uO6gJP0ami_tIU_0paA2" target="_blank" rel="noopener" class="btn btn-primary">Subscribe to Newsletter</a>
+    <p class="act-contact">Questions or interested in partnering with us? Contact <a href="mailto:info@njcivicinfo.org">info@njcivicinfo.org</a>.</p>
   </div>
 </section>
