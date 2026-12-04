@@ -5003,7 +5003,8 @@ p { font-size: inherit !important; }
   padding: 10px 16px;
 }
 
-.ep-staging-banner + .ep-hero { margin-top: 0; }
+.ep-staging-banner + .ep-hero,
+.ep-staging-banner + .page-hero { margin-top: 0; }
 
 .ep-hero .highlight { color: var(--color-yellow); }
 
