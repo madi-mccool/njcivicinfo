@@ -5416,6 +5416,11 @@ p { font-size: inherit !important; }
 .act-resource p { font-size: 15px; line-height: 1.65; color: var(--color-gray-600); margin-bottom: 18px; flex-grow: 1; }
 .act-resource-cta { font-weight: 800; font-size: 15px; color: var(--color-orange); }
 
+.act-resource-soon { position: relative; cursor: default; }
+.act-resource-soon:hover { transform: none; box-shadow: none; border-color: var(--color-gray-200); }
+.act-resource-soon .act-resource-cta { color: var(--color-gray-300); }
+.act-soon-badge { position: absolute; top: -12px; right: 16px; background: var(--color-yellow); color: var(--color-navy-dark); font-size: 11px; font-weight: 900; letter-spacing: 1px; text-transform: uppercase; padding: 4px 10px; border-radius: 4px; }
+
 /* Closing */
 .act-closing .act-closing-ask { color: var(--color-white); font-weight: 800; font-size: 20px; margin-bottom: 28px; }
 .act-contact { margin-top: 36px; margin-bottom: 0 !important; font-size: 16px !important; }
