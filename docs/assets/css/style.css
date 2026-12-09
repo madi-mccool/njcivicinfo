@@ -5435,10 +5435,15 @@ p { font-size: inherit !important; }
 /* Consortium impact numbers */
 .act-impact { margin: 48px auto 0; max-width: 1000px; text-align: center; }
 .act-impact-label { font-size: 13px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; color: var(--color-orange); margin-bottom: 20px; }
-.act-impact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-.act-impact-grid > div { background: var(--color-navy); border-radius: var(--radius); padding: 28px 18px; display: flex; flex-direction: column; gap: 8px; }
-.act-impact-num { font-size: 40px; font-weight: 900; color: var(--color-yellow); line-height: 1; white-space: nowrap; }
-.act-impact-grid span:not(.act-impact-num) { color: rgba(255,255,255,0.88); font-size: 15px; line-height: 1.45; }
+.act-impact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.act-impact-hero, .act-impact-grid > div { background: var(--color-white); border-radius: var(--radius); border-top: 6px solid var(--color-teal); box-shadow: var(--shadow-sm); padding: 32px 24px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+.act-impact-hero { margin-bottom: 20px; padding: 40px 24px; }
+.act-impact-num { font-size: 44px; font-weight: 900; line-height: 1; white-space: nowrap; }
+.act-impact-hero .act-impact-num { font-size: 60px; }
+.act-impact-hero span:not(.act-impact-num), .act-impact-grid span:not(.act-impact-num) { color: var(--color-gray-600); font-size: 16px; line-height: 1.5; }
+.act-impact-teal { border-top-color: var(--color-teal) !important; } .act-impact-teal .act-impact-num { color: var(--color-teal); }
+.act-impact-orange { border-top-color: var(--color-orange) !important; } .act-impact-orange .act-impact-num { color: var(--color-orange); }
+.act-impact-yellow { border-top-color: var(--color-yellow) !important; } .act-impact-yellow .act-impact-num { color: var(--color-yellow); }
 .act-impact-link { display: inline-block; margin-top: 20px; }
 
 /* 50 cents callout */
@@ -5465,7 +5470,9 @@ p { font-size: inherit !important; }
 
 @media (max-width: 900px) {
   .act-stats, .act-stats-3, .act-pillars, .act-join-grid { grid-template-columns: 1fr; }
-  .act-impact-grid { grid-template-columns: 1fr 1fr; }
+  .act-impact-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .act-impact-grid > div { padding: 22px 12px; }
+  .act-impact-hero .act-impact-num { font-size: 40px; }
   .act-resources .act-resource { flex-basis: calc((100% - 24px) / 2); }
 }
 @media (max-width: 600px) {
@@ -5479,6 +5486,7 @@ p { font-size: inherit !important; }
   .act-value { flex-direction: column; text-align: center; gap: 12px; padding: 24px; }
   .act-value-num { font-size: 52px; }
   .act-impact-num { font-size: 28px; }
+  .act-impact-grid span:not(.act-impact-num), .act-impact-hero span:not(.act-impact-num) { font-size: 14px; }
   .act-funding-chart { padding: 24px 16px 20px; }
   .act-bar-headline span { font-size: 36px; }
   .act-cols { gap: 8px; height: 240px; }
