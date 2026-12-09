@@ -5470,7 +5470,7 @@ p { font-size: inherit !important; }
 
 @media (max-width: 900px) {
   .act-stats, .act-stats-3, .act-pillars, .act-join-grid { grid-template-columns: 1fr; }
-  .act-impact-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .act-impact-grid { grid-template-columns: 1fr; gap: 12px; }
   .act-impact-grid > div { padding: 22px 12px; }
   .act-impact-hero .act-impact-num { font-size: 40px; }
   .act-resources .act-resource { flex-basis: calc((100% - 24px) / 2); }
