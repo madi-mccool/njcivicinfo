@@ -5446,6 +5446,7 @@ p { font-size: inherit !important; }
 /* 50 cents callout */
 .act-value { max-width: 760px; margin: 32px auto; display: flex; align-items: center; gap: 28px; background: var(--color-navy); border-radius: var(--radius); padding: 28px 36px; }
 .act-value-num { font-size: 64px; font-weight: 900; color: var(--color-yellow); line-height: 1; flex-shrink: 0; }
+.act-value-num small { display: block; font-size: 16px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.75); margin-bottom: 6px; }
 .act-value p { font-size: 20px; line-height: 1.5; color: rgba(255,255,255,0.9); margin: 0; }
 .act-value strong { color: var(--color-white); }
 
