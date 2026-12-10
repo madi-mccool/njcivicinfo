@@ -15,7 +15,6 @@ staging: true
 #   3. Rename the WordPress /act page slug to act-archive (WP admin).
 # ------------------------------------------------------------------
 pending_links:
-  - "Campaign explainer video embed"
   - "Sign-up form: confirm fields (email required; first name, ZIP optional) and button label 'Count me in' in EveryAction"
 ---
 
@@ -51,7 +50,6 @@ pending_links:
 <nav class="advocacy-nav" aria-label="On this page">
   <div class="content-container">
     <ul class="advocacy-nav-links">
-      <li><a href="#watch">Watch</a></li>
       <li><a href="#why-it-matters">Why It Matters</a></li>
       <li><a href="#the-consortium">The Consortium</a></li>
       <li><a href="#funding">Funding</a></li>
@@ -79,26 +77,10 @@ pending_links:
   </div>
 </section>
 
-<!-- Video -->
-<section class="content-section bg-offwhite" id="watch">
-  <div class="content-container act-narrow">
-    <div class="section-header">
-      <span class="section-label">Watch</span>
-      <h2>See what we&rsquo;re fighting for.</h2>
-    </div>
-    <div class="act-video act-pin" data-pin="Video embed">
-      <!-- Replace this div's contents with the FY28 campaign explainer embed (e.g. YouTube iframe). -->
-      <div class="act-video-placeholder">
-        <i class="fas fa-play-circle" aria-hidden="true"></i>
-        <span>FY28 campaign explainer video</span>
-      </div>
-    </div>
-    <p class="act-caption">A short video about why local news matters, what the Consortium makes possible, and why New Jersey needs to invest in its future.</p>
-  </div>
-</section>
+<!-- Video section removed for now; the explainer video will be added later (styles: .act-video in style.css). -->
 
 <!-- Why It Matters -->
-<section class="content-section" id="why-it-matters">
+<section class="content-section bg-offwhite" id="why-it-matters">
   <div class="content-container">
     <div class="section-header">
       <span class="section-label">Local news makes stronger communities possible</span>
@@ -134,7 +116,7 @@ pending_links:
 </section>
 
 <!-- The Consortium -->
-<section class="content-section bg-offwhite" id="the-consortium">
+<section class="content-section" id="the-consortium">
   <div class="content-container">
     <div class="section-header">
       <span class="section-label">About the Consortium</span>
@@ -191,7 +173,7 @@ pending_links:
 </section>
 
 <!-- Funding -->
-<section class="content-section" id="funding">
+<section class="content-section bg-offwhite" id="funding">
   <div class="content-container">
     <div class="section-header">
       <span class="section-label">The Stakes</span>
@@ -251,7 +233,7 @@ pending_links:
 </section>
 
 <!-- How You Can Help -->
-<section class="content-section bg-offwhite" id="how-you-can-help">
+<section class="content-section" id="how-you-can-help">
   <div class="content-container">
     <div class="section-header">
       <span class="section-label">Get Involved</span>
@@ -349,23 +331,24 @@ pending_links:
         <p>Find your elected representatives and access sample emails and phone scripts.</p>
         <span class="act-resource-cta">Get Started <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
       </a>
-      <a href="https://drive.google.com/drive/folders/1TJZdBi0ddfrjPU8HWiMcMr5jheS0xvcf?usp=drive_link" target="_blank" rel="noopener" class="act-resource">
+      <!-- Coming soon. When ready, change this div back to <a href="https://drive.google.com/drive/folders/1TJZdBi0ddfrjPU8HWiMcMr5jheS0xvcf?usp=drive_link" target="_blank" rel="noopener" class="act-resource">, remove the badge and add a "Download Graphics" CTA. -->
+      <div class="act-resource act-resource-soon" aria-disabled="true">
+        <span class="act-soon-badge">Coming soon</span>
         <i class="fas fa-hashtag" aria-hidden="true"></i>
         <h3>Social Media Graphics</h3>
         <p>Download ready-to-share graphics and messages to help spread the word.</p>
-        <span class="act-resource-cta">Download Graphics <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
-      </a>
+      </div>
       <a href="{{ '/impact-report/' | relative_url }}" class="act-resource">
         <i class="fas fa-chart-line" aria-hidden="true"></i>
         <h3>Consortium Impact Report</h3>
         <p>Explore how investments in local news are making a difference in communities across New Jersey.</p>
         <span class="act-resource-cta">View Impact Report <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
       </a>
-      <a href="https://njcivicinfo.org/map" target="_blank" rel="noopener" class="act-resource">
-        <i class="fas fa-map-marked-alt" aria-hidden="true"></i>
-        <h3>Grantee Map</h3>
-        <p>See the reach of Consortium grantees in communities across New Jersey.</p>
-        <span class="act-resource-cta">Explore the Map <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+      <a href="https://airtable.com/appIraDXsi0lKJqt7/pagnxrWtmegUm1PaL/form" target="_blank" rel="noopener" class="act-resource">
+        <i class="fas fa-comment-dots" aria-hidden="true"></i>
+        <h3>Share Your Story</h3>
+        <p>Has local reporting helped you understand a decision, find a resource, or make a difference in your community? Tell us about it.</p>
+        <span class="act-resource-cta">Share Your Story <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
       </a>
     </div>
   </div>
