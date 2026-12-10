@@ -5354,7 +5354,7 @@ p { font-size: inherit !important; }
 
 /* Stats */
 .act-stats { display: grid; grid-template-columns: 1.15fr 1fr; gap: 24px; max-width: 900px; margin: 48px auto 0; }
-.act-stat { background: var(--color-offwhite); border: 1px solid var(--color-gray-200); border-radius: var(--radius); padding: 36px 32px; }
+.act-stat { background: var(--color-white); border: 1px solid var(--color-gray-200); border-radius: var(--radius); padding: 36px 32px; }
 .act-stat-primary { background: linear-gradient(135deg, var(--color-navy), var(--color-navy-light)); border-color: transparent; }
 .act-stat-num { display: block; font-size: 72px; line-height: 1; font-weight: 900; color: var(--color-orange); margin-bottom: 14px; }
 .act-stat-primary .act-stat-num { color: var(--color-yellow); }
@@ -5372,7 +5372,7 @@ p { font-size: inherit !important; }
 .act-note p { font-size: 17px; font-weight: 700; color: var(--color-navy); line-height: 1.6; }
 
 /* Funding */
-.act-funding-chart { max-width: 1000px; margin: 40px auto 0; background: var(--color-offwhite); border-radius: var(--radius); padding: 40px 48px 32px; border: 1px solid var(--color-gray-200); }
+.act-funding-chart { max-width: 1000px; margin: 40px auto 0; background: var(--color-white); border-radius: var(--radius); padding: 40px 48px 32px; border: 1px solid var(--color-gray-200); }
 .act-bar-headline { font-size: 18px; font-weight: 700; color: var(--color-navy); margin-bottom: 8px; }
 .act-bar-headline span { font-size: 48px; font-weight: 900; color: var(--color-orange); margin-right: 10px; vertical-align: -8px; }
 .act-cols { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; height: 340px; padding-top: 40px; border-bottom: 2px solid var(--color-gray-300); }
@@ -5449,6 +5449,10 @@ p { font-size: inherit !important; }
 .act-value-num small { display: block; font-size: 16px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.75); margin-bottom: 6px; }
 .act-value p { font-size: 20px; line-height: 1.5; color: rgba(255,255,255,0.9); margin: 0; }
 .act-value strong { color: var(--color-white); }
+
+.act-resource-soon { position: relative; cursor: default; }
+.act-resource-soon:hover { transform: none; box-shadow: none; border-color: var(--color-gray-200); }
+.act-soon-badge { position: absolute; top: -12px; right: 16px; background: var(--color-yellow); color: var(--color-navy-dark); font-size: 11px; font-weight: 900; letter-spacing: 1px; text-transform: uppercase; padding: 4px 10px; border-radius: 4px; }
 
 /* Closing */
 .act-closing .act-closing-ask { color: var(--color-white); font-weight: 800; font-size: 20px; margin-bottom: 28px; }
