@@ -10,7 +10,7 @@ description: "Staging copy of the About page with board member photos."
 <!-- STAGING COPY of aboutus.md. Not linked from the nav. Once approved, copy the
      board-grid section below into aboutus.md and delete this file. -->
 
-<div class="staging-banner">Staging draft: board photos, not yet live. Title still needed for Kathryn Quigley.</div>
+<div class="staging-banner">Staging draft: board photos, not yet live.</div>
 
 <section class="page-hero page-hero-about-us">
   <div class="page-hero-content">

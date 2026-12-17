@@ -1,6 +1,7 @@
-- name: Christopher J. Daggett
-  title: "Chairperson, 2025"
-  appointment: Independent Consultant
+- name: Chris Daggett
+  title: Chairperson
+  role: Independent Consultant
+  appointment: Board Appointment - Public
   photo: board/chris-daggett.webp
 
 - name: Molly de Aguiar
@@ -12,7 +13,7 @@
 - name: Therise Edwards
   title: Vice Chairperson
   role: "President, Teshly Solutions LLC"
-  appointment: Public Appointment
+  appointment: Board Appointment - Public
   photo: board/therise-edwards.webp
 
 - name: Brian T. Murray
@@ -46,11 +47,12 @@
   photo: board/david-wildstein.webp
 
 - name: Kim Pearson
-  title: "Associate Professor of Journalism and Professional Writing, Retired"
+  title: Professor Emeritus
   appointment: The College of New Jersey Appointment
   photo: board/kim-pearson.webp
 
 - name: Kathryn Quigley
+  title: "Chairperson, Department of Journalism; Coordinator, Journalism Internships"
   appointment: Rowan University Appointment
   photo: board/kathryn-quigley.webp
 
@@ -60,7 +62,7 @@
   photo: board/marisol-peron.webp
 
 - name: Natalie Hamilton
-  title: "Director of Communications, FIFA World Cup 2026™ NYNJ"
+  title: "Associate Director, Thought Leadership & Issues Communications, Bristol Myers Squibb"
   appointment: Governor Appointment
   photo: board/natalie-hamilton.webp
 
@@ -75,6 +77,6 @@
   photo: board/robin-wilson-glover.webp
 
 - name: Laura Marie Ali
-  title: Chair of Chairs of the GOP
+  title: "President, Triple Win Sales"
   appointment: State Assembly Minority Leader Appointment
   photo: board/laura-marie-ali.webp
