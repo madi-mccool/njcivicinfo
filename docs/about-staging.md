@@ -95,6 +95,7 @@ description: "Staging copy of the About page with board member photos."
         <span class="board-title">{{ member.title }}</span>
         {% if member.role %}<span class="board-title">{{ member.role }}</span>{% endif %}
         <span class="board-appointment">{{ member.appointment }}</span>
+        {% for committee in member.committees %}<span class="board-committee">{{ committee }}</span>{% endfor %}
       </div>
       {% endfor %}
     </div>

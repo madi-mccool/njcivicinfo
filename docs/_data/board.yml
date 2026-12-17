@@ -3,6 +3,9 @@
   role: Independent Consultant
   appointment: Board Appointment - Public
   photo: board/chris-daggett.webp
+  committees:
+    - Finance Committee
+    - Grants Committee
 
 - name: Molly de Aguiar
   title: Treasurer
@@ -15,11 +18,15 @@
   role: "President, Teshly Solutions LLC"
   appointment: Board Appointment - Public
   photo: board/therise-edwards.webp
+  committees:
+    - Grants Committee
 
 - name: Brian T. Murray
   title: "Assistant County Administrator, Morris County Government"
   appointment: State Senate Minority Leader Appointment
   photo: board/brian-murray.webp
+  committees:
+    - Finance Committee
 
 - name: Kevin Belfield
   title: "Dean, College of Science and Liberal Arts"
@@ -30,26 +37,37 @@
   title: "Professor of Communication, Rutgers School of Communication and Information"
   appointment: Rutgers University Appointment
   photo: board/matt-weber.webp
+  committees:
+    - Grants Committee
 
 - name: Carrie Brown
   title: Associate Professor of Journalism
   appointment: Montclair State University Appointment
   photo: board/carrie-brown.webp
+  committees:
+    - Grants Committee
 
 - name: Jerome Montes
   title: "Dir. of Outreach, Communications, and Marketing, NJ Citizen Action"
   appointment: Governor Appointment
   photo: board/jerome-montes.webp
+  committees:
+    - Communications Committee
+    - Grants Committee
 
 - name: David Wildstein
   title: "Editor, NJ Globe"
   appointment: State Senate President Appointment
   photo: board/david-wildstein.webp
+  committees:
+    - Finance Committee
 
 - name: Kim Pearson
   title: Professor Emeritus
   appointment: The College of New Jersey Appointment
   photo: board/kim-pearson.webp
+  committees:
+    - Communications Committee
 
 - name: Kathryn Quigley
   title: "Chairperson, Department of Journalism; Coordinator, Journalism Internships"
@@ -60,11 +78,15 @@
   title: "Senior VP, Global Investor Relations & Comms, Genmab US, Inc"
   appointment: Board - Technology Sector Appointment
   photo: board/marisol-peron.webp
+  committees:
+    - Communications Committee
 
 - name: Natalie Hamilton
   title: "Associate Director, Thought Leadership & Issues Communications, Bristol Myers Squibb"
   appointment: Governor Appointment
   photo: board/natalie-hamilton.webp
+  committees:
+    - Communications Committee
 
 - name: Audrey Kelly
   title: "Executive Director, Kean University Board of Trustees"
@@ -75,6 +97,8 @@
   title: "Director Digital Opinion, NJ Advance Media, Retired"
   appointment: Board - Media Sector Appointment
   photo: board/robin-wilson-glover.webp
+  committees:
+    - Communications Committee
 
 - name: Laura Marie Ali
   title: "President, Triple Win Sales"
