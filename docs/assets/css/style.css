@@ -5542,3 +5542,49 @@ p { font-size: inherit !important; }
   font-weight: 800;
   color: var(--color-navy);
 }
+
+/* ============================================
+   MODEL FOR THE NATION (staging: /staging/model-for-the-nation/)
+   ============================================ */
+.mn-hero h1 { max-width: 900px; }
+.mn-hero ~ .content-section, #timeline { scroll-margin-top: calc(var(--nav-height) + 54px); }
+
+.mn-question { margin: 36px 0; padding-left: 28px; border-left: 6px solid var(--color-yellow); font-size: 28px !important; line-height: 1.4 !important; font-weight: 800; color: var(--color-navy) !important; }
+
+.mn-split { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: start; }
+.mn-copy h2 { font-size: 32px; font-weight: 800; line-height: 1.25; margin-bottom: 20px; }
+.mn-copy h3 { font-size: 24px; font-weight: 800; margin-bottom: 20px; }
+.mn-copy p { font-size: 17px; line-height: 1.75; margin-bottom: 16px; }
+.mn-copy .check-list { margin: 8px 0 24px; }
+
+.mn-timeline { list-style: none; border-left: 3px solid var(--color-gray-200); margin-left: 8px; }
+.mn-timeline li { position: relative; padding: 0 0 28px 32px; }
+.mn-timeline li:last-child { padding-bottom: 0; }
+.mn-timeline li::before { content: ''; position: absolute; left: -10px; top: 7px; width: 17px; height: 17px; border-radius: 50%; background: var(--color-teal); border: 3px solid var(--color-white); }
+.mn-timeline strong { display: block; font-size: 20px; font-weight: 900; line-height: 1.5; color: var(--color-navy); }
+.mn-timeline span { font-size: 17px; line-height: 1.6; }
+
+.mn-panel { max-width: 960px; margin: 40px auto; padding: 36px 40px; background: var(--color-white); border: 1px solid var(--color-gray-200); border-radius: var(--radius); }
+.mn-panel h3 { font-size: 22px; font-weight: 800; margin-bottom: 12px; }
+.mn-list-2col { display: grid; grid-template-columns: 1fr 1fr; column-gap: 40px; }
+
+.mn-rows { max-width: 960px; margin: 40px auto; border-bottom: 1px solid var(--color-gray-200); }
+.mn-row { display: grid; grid-template-columns: 300px 1fr; gap: 40px; padding: 28px 0; border-top: 1px solid var(--color-gray-200); }
+.mn-row h3 { font-size: 21px; font-weight: 800; line-height: 1.35; }
+.mn-row p { font-size: 17px; line-height: 1.7; }
+
+.mn-cards { grid-template-columns: repeat(3, 1fr); margin-top: 0; }
+.mn-after { margin-top: 40px; }
+.mn-cta { max-width: 960px; }
+
+@media (max-width: 900px) {
+  .mn-split { grid-template-columns: 1fr; gap: 48px; }
+  .mn-cards { grid-template-columns: 1fr 1fr; }
+  .mn-row { grid-template-columns: 1fr; gap: 8px; }
+  .mn-hero + .advocacy-nav .advocacy-nav-links { justify-content: safe center; }
+}
+@media (max-width: 600px) {
+  .mn-cards, .mn-list-2col { grid-template-columns: 1fr; }
+  .mn-panel { padding: 28px 24px; }
+  .mn-question { font-size: 22px !important; }
+}
